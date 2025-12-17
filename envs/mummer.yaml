@@ -1,0 +1,8 @@
+name: mummer
+
+channels:
+  - bioconda
+  - conda-forge
+
+dependencies:
+  - mummer==3.23

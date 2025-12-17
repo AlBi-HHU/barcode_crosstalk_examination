@@ -1,0 +1,4 @@
+mapping_mqual: 60
+mapping_minlen: 2000
+mapping_minfrac: 0.7
+mapping_NM: 0.05

@@ -1,0 +1,9 @@
+name: hostile
+
+channels:
+  - bioconda
+  - conda-forge
+
+dependencies:
+  - hostile==1.1.0
+  - defopt==6.4.0
